@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Energy Meter Reading &amp; Consumption Calculator</title>
+<meta name="description" content="Calculate electricity consumption, daily average, projected monthly energy and estimated cost from energy-meter readings, including CT and PT multipliers.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#07111b">
+<link rel="canonical" href="https://sajjadengineeringacademy.com/tools/energy-meter-reading-calculator/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:title" content="Energy Meter Reading & Consumption Calculator">
+<meta property="og:description" content="Turn energy-meter readings into consumption, daily average, projected monthly use and estimated cost.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sajjadengineeringacademy.com/tools/energy-meter-reading-calculator/">
+<meta property="og:site_name" content="Sajjad's Engineering Academy">
+<meta property="og:image" content="https://sajjadengineeringacademy.com/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Energy Meter Reading & Consumption Calculator">
+<meta name="twitter:description" content="Calculate metered energy use with CT/PT multiplier guidance and practical validation checks.">
+<meta name="twitter:image" content="https://sajjadengineeringacademy.com/social-preview.png">
+<link rel="stylesheet" href="../../guide.css">
+<style>
+.meter-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:18px;margin:24px 0}.panel{border:1px solid rgba(145,225,255,.16);border-radius:16px;background:#0b1a27;padding:22px}.input-grid,.result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:12px;color:#c5d5de;font-weight:800}.field input{width:100%;box-sizing:border-box;padding:12px 13px;border:1px solid rgba(145,225,255,.2);border-radius:9px;background:#071521;color:#fff;font:inherit}.field input:focus{outline:2px solid #63ecff;outline-offset:2px}.hint{color:#91a8b7;font-size:12px;line-height:1.65;margin:10px 0 0}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.btn{border:0;border-radius:9px;padding:12px 16px;font-weight:800;cursor:pointer;background:#63ecff;color:#04131d}.btn.secondary{background:#112638;color:#dbe9f1;border:1px solid rgba(145,225,255,.16)}.result{padding:15px;border:1px solid rgba(145,225,255,.12);border-radius:12px;background:#071521}.result small{display:block;color:#91a8b7;margin-bottom:6px}.result strong{font-size:22px;color:#63ecff}.formula{padding:14px;border-left:3px solid #63ecff;background:rgba(99,236,255,.05);margin:12px 0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;overflow:auto}.warning{border-left:3px solid #ffd36a;background:rgba(255,211,106,.06);padding:16px;margin:22px 0;color:#d7e1e7;line-height:1.7}.error{color:#ff9cac;margin-top:12px;min-height:20px;font-size:12px}.check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.check{padding:16px;border:1px solid rgba(145,225,255,.12);border-radius:12px;background:#0b1a27}.check strong{display:block;margin-bottom:6px;color:#dceaf2}.check span{font-size:13px;line-height:1.65;color:#9eb2bf}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;margin:14px 0}th,td{text-align:left;padding:11px;border-bottom:1px solid rgba(145,225,255,.12);font-size:13px}th{color:#dceaf2}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:760px){.meter-layout,.input-grid,.result-grid,.check-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Energy Meter Reading & Consumption Calculator","url":"https://sajjadengineeringacademy.com/tools/energy-meter-reading-calculator/","applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"description":"Calculator for electricity consumption, daily average, monthly projection and cost from meter readings with CT/PT multipliers."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sajjadengineeringacademy.com/"},{"@type":"ListItem","position":2,"name":"Engineering Tools","item":"https://sajjadengineeringacademy.com/tools/"},{"@type":"ListItem","position":3,"name":"Energy Meter Calculator","item":"https://sajjadengineeringacademy.com/tools/energy-meter-reading-calculator/"}]}]}</script>
+</head>
+<body class="guide-body"><a class="skip-link" href="#main-content">Skip to main content</a>
+<main id="main-content" class="guide-shell" tabindex="-1">
+<nav class="guide-breadcrumb" aria-label="Breadcrumb"><a href="../../">Sajjad's Engineering Academy</a> / <a href="../">Engineering Tools</a> / <span aria-current="page">Energy Meter Calculator</span></nav>
+<article>
+<header class="guide-hero"><span class="guide-kicker">Energy Meter Toolkit</span><h1>Energy Meter Reading & Consumption Calculator</h1><p>Convert two cumulative energy-meter readings into actual electricity consumption, daily average, a 30-day projection and estimated cost. The calculation supports direct meters and CT/PT-operated meters.</p></header>
+<div class="guide-content">
+<div class="meter-layout">
+<section class="panel" aria-labelledby="meter-inputs"><h2 id="meter-inputs">Enter meter data</h2><div class="input-grid">
+<div class="field"><label for="startReading">Previous reading (kWh)</label><input id="startReading" type="number" min="0" step="any" value="12450" inputmode="decimal"></div>
+<div class="field"><label for="endReading">Current reading (kWh)</label><input id="endReading" type="number" min="0" step="any" value="12870" inputmode="decimal"></div>
+<div class="field"><label for="days">Days between readings</label><input id="days" type="number" min="0.01" step="any" value="7" inputmode="decimal"></div>
+<div class="field"><label for="tariff">Electricity tariff (cost/kWh)</label><input id="tariff" type="number" min="0" step="any" value="0.45" inputmode="decimal"></div>
+<div class="field"><label for="ctRatio">CT ratio multiplier</label><input id="ctRatio" type="number" min="0.0001" step="any" value="1" inputmode="decimal" aria-describedby="multiplierHelp"></div>
+<div class="field"><label for="ptRatio">PT ratio multiplier</label><input id="ptRatio" type="number" min="0.0001" step="any" value="1" inputmode="decimal" aria-describedby="multiplierHelp"></div>
+</div><p class="hint" id="multiplierHelp">Use 1 for a direct-reading meter. For a 400/5 A CT, enter 80. Enter the PT multiplier separately when applicable. Confirm whether your meter already applies these ratios before using anything other than 1.</p>
+<div class="actions"><button class="btn" id="calculate" type="button">Calculate consumption</button><button class="btn secondary" id="reset" type="button">Reset example</button></div><div class="error" id="error" role="status" aria-live="polite"></div></section>
+<section class="panel" aria-labelledby="meter-results"><h2 id="meter-results">Calculated results</h2><div class="result-grid">
+<div class="result"><small>Register difference</small><strong id="registerDifference">—</strong><span> kWh</span></div>
+<div class="result"><small>Total multiplier</small><strong id="totalMultiplier">—</strong></div>
+<div class="result"><small>Actual energy used</small><strong id="actualEnergy">—</strong><span> kWh</span></div>
+<div class="result"><small>Average per day</small><strong id="dailyAverage">—</strong><span> kWh/day</span></div>
+<div class="result"><small>Projected 30-day use</small><strong id="monthlyProjection">—</strong><span> kWh</span></div>
+<div class="result"><small>Estimated period cost</small><strong id="periodCost">—</strong></div>
+</div><p class="hint">The currency is intentionally generic. Use the same currency basis as the tariff. The 30-day value is a straight-line projection, not a weather- or production-normalized forecast.</p><p class="sr-only" id="announcement" role="status" aria-live="polite"></p></section>
+</div>
+<h2>Formulas used</h2>
+<div class="formula">Register difference = current reading − previous reading</div>
+<div class="formula">Total multiplier = CT multiplier × PT multiplier</div>
+<div class="formula">Actual energy (kWh) = register difference × total multiplier</div>
+<div class="formula">Daily average = actual energy ÷ days between readings</div>
+<div class="formula">Estimated cost = actual energy × tariff</div>
+<h2>Before accepting the result</h2><div class="check-grid">
+<div class="check"><strong>Confirm the register</strong><span>Use the cumulative import-active-energy register, commonly labelled kWh or 1.8.0. Do not mix kW demand, kVAh, kvarh or export registers.</span></div>
+<div class="check"><strong>Check CT/PT treatment</strong><span>Some meters display primary values with ratios already programmed. Applying an external multiplier again would overstate consumption.</span></div>
+<div class="check"><strong>Match timestamps</strong><span>Record the reading date and time. Compare equal operating periods when investigating changes in energy intensity.</span></div>
+<div class="check"><strong>Investigate rollovers</strong><span>A lower current reading may indicate a register rollover, meter replacement, reset or transcription error. This tool deliberately rejects it.</span></div>
+</div>
+<h2>Common energy-meter arrangements</h2><div class="table-wrap"><table><thead><tr><th>Arrangement</th><th>Typical use</th><th>Multiplier approach</th></tr></thead><tbody><tr><td>Direct connected</td><td>Lower-current final circuits and small loads</td><td>Normally 1, if the display is already primary kWh</td></tr><tr><td>CT operated</td><td>Higher-current LV feeders</td><td>CT primary current ÷ CT secondary current, unless programmed in the meter</td></tr><tr><td>CT/PT operated</td><td>Medium- or high-voltage metering</td><td>CT ratio × PT ratio, unless the displayed value is already primary</td></tr><tr><td>Smart/interval meter</td><td>Utility, tenant or energy-management monitoring</td><td>Use the configured scaling and validated export specification</td></tr></tbody></table></div>
+<div class="warning"><strong>Electrical safety:</strong> do not open live meter chambers, disturb CT secondary circuits, remove seals or access utility-controlled equipment to obtain a reading. CT secondaries can develop dangerous voltage if opened while primary current is flowing. Use approved procedures, isolation/LOTO, suitable PPE and competent authorized personnel. For billing disputes, use the utility or metering provider's verified data.</div>
+<h2>Use the result well</h2><p>A reading difference shows total energy, not why it changed. Compare it with production, occupancy, weather, runtime and load schedules. For a credible energy-saving project, use measured baseline and post-improvement periods with similar operating conditions, then continue with the <a href="../energy-cost-payback-calculator/">Energy Cost & Simple Payback Calculator</a>.</p>
+<nav aria-label="Continue learning"><a href="../">All engineering tools</a> · <a href="../three-phase-power-calculator/">Three-Phase Power Calculator</a> · <a href="../../resources/energy-saving-opportunity-baseline-worksheet/">Energy Baseline Worksheet</a> · <a href="../../">Academy Home</a></nav>
+</div></article></main>
+<footer class="guide-footer">Sajjad's Engineering Academy — free practical engineering learning for the real workplace.</footer>
+<script>
+(()=>{const $=id=>document.getElementById(id);const fields=['startReading','endReading','days','tariff','ctRatio','ptRatio'];const format=value=>new Intl.NumberFormat(undefined,{maximumFractionDigits:2}).format(value);function calculate(){const values=Object.fromEntries(fields.map(id=>[id,Number($(id).value)]));const error=$('error');error.textContent='';if(fields.some(id=>!Number.isFinite(values[id]))){error.textContent='Enter a valid number in every field.';return}if(values.startReading<0||values.endReading<0||values.days<=0||values.tariff<0||values.ctRatio<=0||values.ptRatio<=0){error.textContent='Readings and tariff cannot be negative; days and multipliers must be greater than zero.';return}if(values.endReading<values.startReading){error.textContent='The current reading is lower than the previous reading. Check for rollover, meter replacement or a recording error.';return}const difference=values.endReading-values.startReading;const multiplier=values.ctRatio*values.ptRatio;const actual=difference*multiplier;const daily=actual/values.days;const monthly=daily*30;const cost=actual*values.tariff;$('registerDifference').textContent=format(difference);$('totalMultiplier').textContent=format(multiplier);$('actualEnergy').textContent=format(actual);$('dailyAverage').textContent=format(daily);$('monthlyProjection').textContent=format(monthly);$('periodCost').textContent=format(cost);$('announcement').textContent=`Actual energy used ${format(actual)} kilowatt-hours; daily average ${format(daily)} kilowatt-hours; estimated cost ${format(cost)}.`}function reset(){const defaults={startReading:12450,endReading:12870,days:7,tariff:.45,ctRatio:1,ptRatio:1};for(const [id,value] of Object.entries(defaults))$(id).value=value;calculate()}$('calculate').addEventListener('click',calculate);$('reset').addEventListener('click',reset);fields.forEach(id=>$(id).addEventListener('keydown',event=>{if(event.key==='Enter')calculate()}));calculate()})();
+</script>
+</body>
+</html>
