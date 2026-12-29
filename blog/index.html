@@ -113,5 +113,5 @@
 <script>
 (()=>{const search=document.getElementById('blogSearch'),cards=[...document.querySelectorAll('.blog-card')],buttons=[...document.querySelectorAll('.filter-btn')];let filter='all';function apply(){const q=(search?.value||'').trim().toLowerCase();cards.forEach(card=>{const matchesFilter=filter==='all'||card.dataset.category===filter;const text=(card.dataset.search+' '+card.textContent).toLowerCase();card.classList.toggle('hidden-blog',!(matchesFilter&&(!q||text.includes(q))))})}search?.addEventListener('input',apply);buttons.forEach(btn=>btn.addEventListener('click',()=>{filter=btn.dataset.filter||'all';buttons.forEach(b=>b.classList.toggle('active',b===btn));apply()}))})();
 </script>
-</body>
+<script src="/assistant.js" defer></script></body>
 </html>
