@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pump Cavitation: Signs, NPSH Explained and How to Fix It</title>
+<meta name="description" content="Recognise pump cavitation, understand NPSH in plain language, follow a worked example with diagrams and fix the suction problem behind it.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#07111b">
+<link rel="canonical" href="https://sajjadengineeringacademy.com/blog/pump-cavitation.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Sajjad's Engineering Academy Engineering Feed" href="/feed.xml">
+<meta property="og:title" content="Pump Cavitation: Signs, NPSH Explained and How to Fix It">
+<meta property="og:description" content="Recognise pump cavitation, understand NPSH in plain language, follow a worked example with diagrams and fix the suction problem behind it.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://sajjadengineeringacademy.com/blog/pump-cavitation.html">
+<meta property="og:site_name" content="Sajjad's Engineering Academy">
+<meta property="og:image" content="https://sajjadengineeringacademy.com/blog/images/pump-cavitation.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustration of a pump impeller with vapour bubbles around its centre">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pump Cavitation: Signs, NPSH Explained and How to Fix It">
+<meta name="twitter:description" content="Recognise pump cavitation, understand NPSH in plain language, follow a worked example with diagrams and fix the suction problem behind it.">
+<meta name="twitter:image" content="https://sajjadengineeringacademy.com/blog/images/pump-cavitation.png">
+<meta name="twitter:image:alt" content="Illustration of a pump impeller with vapour bubbles around its centre">
+<link rel="stylesheet" href="/marketplace.css">
+<link rel="stylesheet" href="/seo.css">
+<link rel="stylesheet" href="/blog/article.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Pump Cavitation: Signs, NPSH Explained and How to Fix It","description":"Recognise pump cavitation, understand NPSH in plain language, follow a worked example with diagrams and fix the suction problem behind it.","image":"https://sajjadengineeringacademy.com/blog/images/pump-cavitation.png","datePublished":"2026-12-30","dateModified":"2026-12-30","mainEntityOfPage":"https://sajjadengineeringacademy.com/blog/pump-cavitation.html","inLanguage":"en","author":{"@type":"Person","name":"Sajjad Ahmad","url":"https://sajjadengineeringacademy.com/about.html"},"publisher":{"@type":"EducationalOrganization","name":"Sajjad\u0027s Engineering Academy","url":"https://sajjadengineeringacademy.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sajjadengineeringacademy.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://sajjadengineeringacademy.com/blog/"},{"@type":"ListItem","position":3,"name":"Pump Cavitation: Signs, NPSH Explained and How to Fix It","item":"https://sajjadengineeringacademy.com/blog/pump-cavitation.html"}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="topbar"><div class="container"><span>Free practical engineering learning for the real workplace</span><span>Illustrated Engineering Articles</span></div></div>
+<header class="nav"><div class="container nav-inner"><a class="brand" href="/index.html" aria-label="Sajjad's Engineering Academy home"><div class="brand-mark">SEA</div><div class="brand-copy"><strong>Sajjad's Engineering Academy</strong><small>Practical Engineering • Real Workplace</small></div></a><div class="market-search"><input aria-label="Search learning topics" placeholder="What do you want to learn? HVAC, PLC, maintenance..."></div><button class="menu" aria-label="Open navigation">☰</button><nav class="nav-links" aria-label="Primary navigation"><a href="/index.html">Home</a><a href="/courses.html">Explore</a><a href="/guides/">Guides</a><a href="/tools/">Tools</a><a href="/resources.html">Resources</a><a class="active" href="/blog/">Blog</a><a href="/become-instructor.html">Teach on SEA</a><a class="nav-cta" href="/student-dashboard.html">My Learning</a></nav></div></header>
+<main id="main-content">
+<article>
+<header class="story-hero"><div class="story-wrap"><nav class="story-crumb" aria-label="Breadcrumb"><a href="/index.html">Home</a> / <a href="/blog/">Blog</a> / Pumps &amp; Mechanical</nav><h1>Pump Cavitation: Signs, NPSH Explained and How to Fix It</h1><p class="story-meta">By Sajjad Ahmad &middot; <time datetime="2026-12-30">30 December 2026</time> &middot; 4 min read</p><img src="/blog/images/pump-cavitation.svg" width="1200" height="630" fetchpriority="high" alt="Illustration of a pump impeller with vapour bubbles around its centre"></div></header>
+<div class="story-wrap story-body">
+<nav class="story-toc" aria-label="In this article"><strong>In this article</strong><ul><li><a href="#signs">Signs to look for</a></li><li><a href="#npsh">NPSH in plain language</a></li><li><a href="#example">Worked example</a></li><li><a href="#fix">How to fix it</a></li></ul></nav>
+<p class="lead">A pump that sounds as if it is moving gravel may be cavitating. The noise is vapour bubbles collapsing inside the pump. Left alone, cavitation can cut the flow, shake the bearings and seal, and eat into the impeller. The cause is often on the suction side, not inside the pump.</p>
+
+<h2 id="what">What happens inside the pump</h2>
+<ol>
+<li>Pressure drops as liquid enters the centre of the impeller.</li>
+<li>If it falls below the liquid's vapour pressure, some of the liquid boils and forms bubbles. This can happen in cold water.</li>
+<li>The bubbles move to a higher-pressure area and collapse violently against the metal.</li>
+</ol>
+
+<h2 id="signs">Signs to look for</h2>
+<ul class="check-grid">
+<li>Rattling or crackling noise</li><li>Lower flow or discharge pressure</li><li>Unsteady pressure gauge or motor current</li><li>Higher vibration</li><li>Repeated seal or bearing failures</li><li>Pitted, sponge-like impeller surface</li>
+</ul>
+<p>Air leaking into the suction pipe can sound similar. Check suction joints and the pump's shaft seal before you decide that it is cavitation.</p>
+
+<h2 id="npsh">NPSH in plain language</h2>
+<p>NPSH stands for net positive suction head. Two values matter:</p>
+<ul>
+<li><strong>NPSH available (NPSHa)</strong> is what your installation provides. You calculate it.</li>
+<li><strong>NPSH required (NPSHr)</strong> is what the pump needs. It is on the manufacturer's curve and rises with flow.</li>
+</ul>
+<div class="callout"><strong>The rule</strong><p>NPSHa must be higher than NPSHr, with a margin. NPSHr is normally the point where the pump has already lost 3% of its head, so some cavitation is present by then. Ask the manufacturer what margin your pump needs.</p></div>
+
+<h2 id="example">Worked example</h2>
+<p>A pump lifts water at 20 &deg;C from an open tank at sea level. The water surface is 3 m below the pump, and the suction pipe loses 1 m to friction.</p>
+<figure><img src="/blog/images/npsh-suction-head.svg" width="800" height="650" loading="lazy" alt="Diagram of a pump lifting water 3 metres from an open tank. Air pressure 10.35 m minus vapour pressure 0.24 m, lift 3 m and friction 1 m leaves 6.1 m NPSH available"><figcaption>NPSHa = 10.35 &minus; 0.24 &minus; 3.00 &minus; 1.00 = 6.1 m.</figcaption></figure>
+<p>If the pump's curve shows an NPSHr of 4 m at this flow, the margin is 2.1 m. If someone opens the discharge valve and the flow rises until NPSHr is 6 m, the margin has almost gone.</p>
+<p>If the tank is above the pump, <strong>add</strong> the height instead of subtracting it.</p>
+
+<h2 id="temperature">Why hot water makes it worse</h2>
+<p>Hot water boils more easily, so its vapour pressure uses up more of the available head. Here is the same pump with hotter water:</p>
+<figure><img src="/blog/images/npsh-water-temperature.svg" width="800" height="584" loading="lazy" alt="Bar chart of NPSH available at the same pump: 6.1 m at 20 degrees, 5.7 m at 40, 4.4 m at 60 and 1.7 m at 80 degrees Celsius"><figcaption>Same tank, lift and friction loss. Only the water temperature changes.</figcaption></figure>
+
+<h2 id="fix">How to fix it</h2>
+<h3>Quick checks first</h3>
+<ol>
+<li>Is the suction valve fully open?</li>
+<li>Is the suction strainer clean? Compare the pressure before and after it.</li>
+<li>Has the tank level dropped?</li>
+<li>Is the liquid hotter than usual?</li>
+<li>Is the pump running at a higher flow than it was selected for?</li>
+</ol>
+<h3>Lasting corrections</h3>
+<ul>
+<li>Raise the liquid level or lower the pump.</li>
+<li>Use a larger or shorter suction pipe with fewer bends.</li>
+<li>Bring the pump back to its intended flow. Reducing speed also lowers NPSHr.</li>
+<li>Ask the manufacturer about an impeller or pump with a lower NPSHr.</li>
+</ul>
+<div class="callout warn"><strong>Do not throttle the suction valve</strong><p>It lowers the pressure at the pump inlet and makes cavitation worse. If you need to reduce flow, use the discharge valve or speed control, and stay above the pump's minimum flow. Isolate, lock out and depressurise before opening a strainer or pump.</p></div>
+
+<h2>Sources</h2>
+<ul><li><a href="https://www.ksb.com/en-global/centrifugal-pump-lexicon/article/npsh-1116954" target="_blank" rel="noopener noreferrer">KSB Centrifugal Pump Lexicon: NPSH</a></li></ul>
+<h2>Read next</h2>
+<ul><li><a href="/guides/bearing-failure/">Bearing failure analysis</a></li><li><a href="/guides/root-cause-analysis-5-why/">Root cause analysis and 5 Why</a></li></ul>
+<p class="story-meta">General education only. Follow the manufacturer's manual, your site procedures and local law.</p>
+</div>
+</article>
+</main>
+<footer class="footer"><div class="container footer-inner"><div class="brand"><div class="brand-mark">SEA</div><div class="brand-copy"><strong>Sajjad's Engineering Academy</strong><small>Learn • Troubleshoot • Improve</small></div></div><div><div class="footer-links"><a href="/courses.html">Courses</a><a href="/guides/">Guides</a><a href="/tools/">Tools</a><a href="/resources.html">Resources</a><a href="/blog/">Blog</a><a href="/feed.xml">RSS</a><a href="https://www.facebook.com/profile.php?id=61593903033128" target="_blank" rel="noopener noreferrer">SEA Facebook</a><a href="https://www.facebook.com/AutotechPakistan" target="_blank" rel="noopener noreferrer">Autotech Facebook</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/faq.html">FAQ</a></div><div class="footer-legal" style="margin-top:10px"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></div><div class="copyright">© <span data-year></span> SEA</div></div></footer>
+<script src="/marketplace.js"></script><script src="/auth.js"></script>
+</body>
+</html>

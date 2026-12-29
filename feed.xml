@@ -5,9 +5,30 @@
     <link>https://sajjadengineeringacademy.com/</link>
     <description>Practical engineering guides and research digests for maintenance, reliability, HVAC, electrical systems, automation, utilities and industrial troubleshooting.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://sajjadengineeringacademy.com/feed.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>Compressed Air Leaks: How to Find, Measure and Fix Them</title>
+      <link>https://sajjadengineeringacademy.com/blog/compressed-air-leaks.html</link>
+      <guid isPermaLink="true">https://sajjadengineeringacademy.com/blog/compressed-air-leaks.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Measure compressed air leakage, find leaks safely, work out what each one costs and repair the expensive ones first, with charts and worked examples.</description>
+    </item>
+    <item>
+      <title>Motor Overheating: Causes and Checks in the Right Order</title>
+      <link>https://sajjadengineeringacademy.com/blog/motor-overheating.html</link>
+      <guid isPermaLink="true">https://sajjadengineeringacademy.com/blog/motor-overheating.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Find out why an electric motor runs hot. Check load, voltage unbalance, cooling, speed and bearings in order, with a chart and a worked example.</description>
+    </item>
+    <item>
+      <title>Pump Cavitation: Signs, NPSH Explained and How to Fix It</title>
+      <link>https://sajjadengineeringacademy.com/blog/pump-cavitation.html</link>
+      <guid isPermaLink="true">https://sajjadengineeringacademy.com/blog/pump-cavitation.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Recognise pump cavitation, understand NPSH in plain language, follow a worked example with diagrams and fix the suction problem behind it.</description>
+    </item>
     <item>
       <title>Latest Google Scholar Engineering Research — September 2026</title>
       <link>https://sajjadengineeringacademy.com/blog/google-scholar-research-september-2026.html</link>
